@@ -1,49 +1,77 @@
 {
   "zdroj": "https://hydro.chmi.cz/hppsoldv/hpps_prfdyn.php?seq=307225",
   "stanice": "Praha - Chuchle (Vltava)",
-  "aktualizovano_utc": "2026-12-19T10:01:12.801521Z",
+  "aktualizovano_utc": "2026-12-19T13:02:46.603039Z",
   "aktualni": {
-    "datetime": "19.12.2026 10:50",
+    "datetime": "19.12.2026 13:50",
     "stav_cm": 44,
     "prutok_m3s": 44.3,
-    "teplota_c": 4.7,
-    "teplota_raw_c": 4.2
+    "teplota_c": 4.8,
+    "teplota_raw_c": 4.3
   },
   "poslednich_24h": [
     {
-      "datetime": "19.12.2026 10:50",
+      "datetime": "19.12.2026 13:50",
+      "stav_cm": 44,
+      "prutok_m3s": 44.3,
+      "teplota_c": 4.8,
+      "teplota_raw_c": 4.3
+    },
+    {
+      "datetime": "19.12.2026 13:40",
+      "stav_cm": 44,
+      "prutok_m3s": 44.3,
+      "teplota_c": 4.8,
+      "teplota_raw_c": 4.3
+    },
+    {
+      "datetime": "19.12.2026 13:30",
+      "stav_cm": 43,
+      "prutok_m3s": 41.8,
+      "teplota_c": 4.8,
+      "teplota_raw_c": 4.3
+    },
+    {
+      "datetime": "19.12.2026 13:20",
+      "stav_cm": 44,
+      "prutok_m3s": 44.3,
+      "teplota_c": 4.8,
+      "teplota_raw_c": 4.3
+    },
+    {
+      "datetime": "19.12.2026 13:10",
+      "stav_cm": 44,
+      "prutok_m3s": 44.3,
+      "teplota_c": 4.8,
+      "teplota_raw_c": 4.3
+    },
+    {
+      "datetime": "19.12.2026 13:00",
+      "stav_cm": 43,
+      "prutok_m3s": 41.8,
+      "teplota_c": 4.8,
+      "teplota_raw_c": 4.3
+    },
+    {
+      "datetime": "19.12.2026 12:50",
       "stav_cm": 44,
       "prutok_m3s": 44.3,
       "teplota_c": 4.7,
       "teplota_raw_c": 4.2
     },
     {
-      "datetime": "19.12.2026 10:40",
+      "datetime": "19.12.2026 12:00",
       "stav_cm": 44,
       "prutok_m3s": 44.3,
       "teplota_c": 4.7,
       "teplota_raw_c": 4.2
     },
     {
-      "datetime": "19.12.2026 10:30",
+      "datetime": "19.12.2026 11:00",
       "stav_cm": 44,
       "prutok_m3s": 44.3,
-      "teplota_c": 4.7,
-      "teplota_raw_c": 4.2
-    },
-    {
-      "datetime": "19.12.2026 10:20",
-      "stav_cm": 44,
-      "prutok_m3s": 44.3,
-      "teplota_c": 4.7,
-      "teplota_raw_c": 4.2
-    },
-    {
-      "datetime": "19.12.2026 10:10",
-      "stav_cm": 44,
-      "prutok_m3s": 44.3,
-      "teplota_c": 4.7,
-      "teplota_raw_c": 4.2
+      "teplota_c": 4.6,
+      "teplota_raw_c": 4.1
     },
     {
       "datetime": "19.12.2026 10:00",
@@ -51,13 +79,6 @@
       "prutok_m3s": 44.3,
       "teplota_c": 4.7,
       "teplota_raw_c": 4.2
-    },
-    {
-      "datetime": "19.12.2026 09:50",
-      "stav_cm": 44,
-      "prutok_m3s": 44.3,
-      "teplota_c": 4.6,
-      "teplota_raw_c": 4.1
     },
     {
       "datetime": "19.12.2026 09:00",
@@ -205,27 +226,6 @@
       "prutok_m3s": 49.7,
       "teplota_c": 4.9,
       "teplota_raw_c": 4.4
-    },
-    {
-      "datetime": "18.12.2026 12:00",
-      "stav_cm": 46,
-      "prutok_m3s": 49.7,
-      "teplota_c": 4.8,
-      "teplota_raw_c": 4.3
-    },
-    {
-      "datetime": "18.12.2026 11:00",
-      "stav_cm": 46,
-      "prutok_m3s": 49.7,
-      "teplota_c": 4.7,
-      "teplota_raw_c": 4.2
-    },
-    {
-      "datetime": "18.12.2026 10:00",
-      "stav_cm": 46,
-      "prutok_m3s": 49.7,
-      "teplota_c": 4.7,
-      "teplota_raw_c": 4.2
     }
   ]
 }
