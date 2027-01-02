@@ -1,45 +1,150 @@
 {
   "zdroj": "https://hydro.chmi.cz/hppsoldv/hpps_prfdyn.php?seq=307225",
   "stanice": "Praha - Chuchle (Vltava)",
-  "aktualizovano_utc": "2027-01-01T13:03:23.737337Z",
+  "aktualizovano_utc": "2027-01-02T03:11:48.208040Z",
   "aktualni": {
-    "datetime": "01.01.2027 13:50",
-    "stav_cm": 46,
-    "prutok_m3s": 49.7,
-    "teplota_c": 5.5,
-    "teplota_raw_c": 5.0
+    "datetime": "02.01.2027 04:00",
+    "stav_cm": 47,
+    "prutok_m3s": 52.7,
+    "teplota_c": 5.1,
+    "teplota_raw_c": 4.6
   },
   "poslednich_24h": [
     {
-      "datetime": "01.01.2027 13:50",
+      "datetime": "02.01.2027 04:00",
+      "stav_cm": 47,
+      "prutok_m3s": 52.7,
+      "teplota_c": 5.1,
+      "teplota_raw_c": 4.6
+    },
+    {
+      "datetime": "02.01.2027 03:50",
       "stav_cm": 46,
       "prutok_m3s": 49.7,
-      "teplota_c": 5.5,
-      "teplota_raw_c": 5.0
+      "teplota_c": 5.1,
+      "teplota_raw_c": 4.6
     },
     {
-      "datetime": "01.01.2027 13:40",
+      "datetime": "02.01.2027 03:40",
+      "stav_cm": 46,
+      "prutok_m3s": 49.7,
+      "teplota_c": 5.1,
+      "teplota_raw_c": 4.6
+    },
+    {
+      "datetime": "02.01.2027 03:30",
+      "stav_cm": 46,
+      "prutok_m3s": 49.7,
+      "teplota_c": 5.1,
+      "teplota_raw_c": 4.6
+    },
+    {
+      "datetime": "02.01.2027 03:20",
       "stav_cm": 47,
       "prutok_m3s": 52.7,
+      "teplota_c": 5.1,
+      "teplota_raw_c": 4.6
+    },
+    {
+      "datetime": "02.01.2027 03:10",
+      "stav_cm": 46,
+      "prutok_m3s": 49.7,
+      "teplota_c": 5.1,
+      "teplota_raw_c": 4.6
+    },
+    {
+      "datetime": "02.01.2027 03:00",
+      "stav_cm": 46,
+      "prutok_m3s": 49.7,
+      "teplota_c": 5.1,
+      "teplota_raw_c": 4.6
+    },
+    {
+      "datetime": "02.01.2027 02:00",
+      "stav_cm": 45,
+      "prutok_m3s": 46.9,
+      "teplota_c": 5.2,
+      "teplota_raw_c": 4.7
+    },
+    {
+      "datetime": "02.01.2027 01:00",
+      "stav_cm": 47,
+      "prutok_m3s": 52.7,
+      "teplota_c": 5.2,
+      "teplota_raw_c": 4.7
+    },
+    {
+      "datetime": "02.01.2027 00:00",
+      "stav_cm": 47,
+      "prutok_m3s": 52.7,
+      "teplota_c": 5.3,
+      "teplota_raw_c": 4.8
+    },
+    {
+      "datetime": "01.01.2027 23:00",
+      "stav_cm": 46,
+      "prutok_m3s": 49.7,
+      "teplota_c": 5.3,
+      "teplota_raw_c": 4.8
+    },
+    {
+      "datetime": "01.01.2027 22:00",
+      "stav_cm": 47,
+      "prutok_m3s": 52.7,
+      "teplota_c": 5.3,
+      "teplota_raw_c": 4.8
+    },
+    {
+      "datetime": "01.01.2027 21:00",
+      "stav_cm": 47,
+      "prutok_m3s": 52.7,
+      "teplota_c": 5.3,
+      "teplota_raw_c": 4.8
+    },
+    {
+      "datetime": "01.01.2027 20:00",
+      "stav_cm": 46,
+      "prutok_m3s": 49.7,
+      "teplota_c": 5.3,
+      "teplota_raw_c": 4.8
+    },
+    {
+      "datetime": "01.01.2027 19:00",
+      "stav_cm": 46,
+      "prutok_m3s": 49.7,
+      "teplota_c": 5.3,
+      "teplota_raw_c": 4.8
+    },
+    {
+      "datetime": "01.01.2027 18:00",
+      "stav_cm": 47,
+      "prutok_m3s": 52.7,
+      "teplota_c": 5.3,
+      "teplota_raw_c": 4.8
+    },
+    {
+      "datetime": "01.01.2027 17:00",
+      "stav_cm": 47,
+      "prutok_m3s": 52.7,
+      "teplota_c": 5.3,
+      "teplota_raw_c": 4.8
+    },
+    {
+      "datetime": "01.01.2027 16:00",
+      "stav_cm": 46,
+      "prutok_m3s": 49.7,
       "teplota_c": 5.4,
       "teplota_raw_c": 4.9
     },
     {
-      "datetime": "01.01.2027 13:30",
-      "stav_cm": 47,
-      "prutok_m3s": 52.7,
+      "datetime": "01.01.2027 15:00",
+      "stav_cm": 46,
+      "prutok_m3s": 49.7,
       "teplota_c": 5.4,
       "teplota_raw_c": 4.9
     },
     {
-      "datetime": "01.01.2027 13:20",
-      "stav_cm": 47,
-      "prutok_m3s": 52.7,
-      "teplota_c": 5.4,
-      "teplota_raw_c": 4.9
-    },
-    {
-      "datetime": "01.01.2027 13:10",
+      "datetime": "01.01.2027 14:00",
       "stav_cm": 47,
       "prutok_m3s": 52.7,
       "teplota_c": 5.4,
@@ -114,104 +219,6 @@
       "prutok_m3s": 52.7,
       "teplota_c": 5.5,
       "teplota_raw_c": 5.0
-    },
-    {
-      "datetime": "01.01.2027 03:00",
-      "stav_cm": 47,
-      "prutok_m3s": 52.7,
-      "teplota_c": 5.5,
-      "teplota_raw_c": 5.0
-    },
-    {
-      "datetime": "01.01.2027 02:00",
-      "stav_cm": 48,
-      "prutok_m3s": 56.0,
-      "teplota_c": 5.6,
-      "teplota_raw_c": 5.1
-    },
-    {
-      "datetime": "01.01.2027 01:00",
-      "stav_cm": 47,
-      "prutok_m3s": 52.7,
-      "teplota_c": 5.6,
-      "teplota_raw_c": 5.1
-    },
-    {
-      "datetime": "01.01.2027 00:00",
-      "stav_cm": 48,
-      "prutok_m3s": 56.0,
-      "teplota_c": 5.7,
-      "teplota_raw_c": 5.2
-    },
-    {
-      "datetime": "31.12.2026 23:00",
-      "stav_cm": 47,
-      "prutok_m3s": 52.7,
-      "teplota_c": 5.6,
-      "teplota_raw_c": 5.1
-    },
-    {
-      "datetime": "31.12.2026 22:00",
-      "stav_cm": 47,
-      "prutok_m3s": 52.7,
-      "teplota_c": 5.6,
-      "teplota_raw_c": 5.1
-    },
-    {
-      "datetime": "31.12.2026 21:00",
-      "stav_cm": 46,
-      "prutok_m3s": 49.7,
-      "teplota_c": 5.7,
-      "teplota_raw_c": 5.2
-    },
-    {
-      "datetime": "31.12.2026 20:00",
-      "stav_cm": 48,
-      "prutok_m3s": 56.0,
-      "teplota_c": 5.7,
-      "teplota_raw_c": 5.2
-    },
-    {
-      "datetime": "31.12.2026 19:00",
-      "stav_cm": 49,
-      "prutok_m3s": 59.4,
-      "teplota_c": 5.7,
-      "teplota_raw_c": 5.2
-    },
-    {
-      "datetime": "31.12.2026 18:00",
-      "stav_cm": 47,
-      "prutok_m3s": 52.7,
-      "teplota_c": 5.7,
-      "teplota_raw_c": 5.2
-    },
-    {
-      "datetime": "31.12.2026 17:00",
-      "stav_cm": 47,
-      "prutok_m3s": 52.7,
-      "teplota_c": 5.8,
-      "teplota_raw_c": 5.3
-    },
-    {
-      "datetime": "31.12.2026 16:00",
-      "stav_cm": 47,
-      "prutok_m3s": 52.7,
-      "teplota_c": 5.7,
-      "teplota_raw_c": 5.2
-    },
-    {
-      "datetime": "31.12.2026 15:00",
-      "stav_cm": 48,
-      "prutok_m3s": 56.0,
-      "teplota_c": 5.8,
-      "teplota_raw_c": 5.3
-    },
-    {
-      "datetime": "31.12.2026 14:00",
-      "stav_cm": 48,
-      "prutok_m3s": 56.0,
-      "teplota_c": 5.8,
-      "teplota_raw_c": 5.3
     }
   ]
 }
